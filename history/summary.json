@@ -37,7 +37,7 @@
     "timeDay": 417,
     "timeWeek": 291,
     "timeMonth": 310,
-    "timeYear": 529,
+    "timeYear": 530,
     "dailyMinutesDown": {
       "2026-01-27": 33,
       "2026-07-24": 376,
@@ -81,7 +81,7 @@
     "timeDay": 245,
     "timeWeek": 442,
     "timeMonth": 437,
-    "timeYear": 534,
+    "timeYear": 532,
     "dailyMinutesDown": {
       "2026-06-04": 385,
       "2026-06-03": 80,
@@ -101,22 +101,22 @@
     "url": "https://dolar.wilkinsonpc.com.co/",
     "icon": "https://icons.duckduckgo.com/ip3/dolar.wilkinsonpc.com.co.ico",
     "slug": "dolar-trm",
-    "status": "down",
-    "uptime": "99.87%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "92.17%",
-    "uptimeMonth": "97.12%",
-    "uptimeYear": "99.76%",
+    "status": "up",
+    "uptime": "99.86%",
+    "uptimeDay": "87.86%",
+    "uptimeWeek": "90.44%",
+    "uptimeMonth": "96.73%",
+    "uptimeYear": "99.73%",
     "time": 240,
-    "timeDay": 182,
-    "timeWeek": 275,
-    "timeMonth": 270,
-    "timeYear": 232,
+    "timeDay": 341,
+    "timeWeek": 305,
+    "timeMonth": 280,
+    "timeYear": 233,
     "dailyMinutesDown": {
       "2026-11-22": 471,
       "2026-12-17": 433,
       "2026-12-18": 355,
-      "2026-12-19": 0
+      "2026-12-19": 175
     }
   },
   {
@@ -134,7 +134,7 @@
     "timeDay": 464,
     "timeWeek": 330,
     "timeMonth": 363,
-    "timeYear": 382,
+    "timeYear": 381,
     "dailyMinutesDown": {
       "2025-12-24": 20,
       "2026-05-31": 96,
@@ -157,7 +157,7 @@
     "timeDay": 417,
     "timeWeek": 291,
     "timeMonth": 310,
-    "timeYear": 529,
+    "timeYear": 530,
     "dailyMinutesDown": {
       "2026-01-27": 33,
       "2026-07-24": 376,
