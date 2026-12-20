@@ -13,7 +13,7 @@
     "time": 132,
     "timeDay": 70,
     "timeWeek": 95,
-    "timeMonth": 93,
+    "timeMonth": 94,
     "timeYear": 120,
     "dailyMinutesDown": {
       "2025-12-24": 20,
@@ -36,7 +36,7 @@
     "time": 484,
     "timeDay": 338,
     "timeWeek": 297,
-    "timeMonth": 311,
+    "timeMonth": 312,
     "timeYear": 529,
     "dailyMinutesDown": {
       "2026-01-27": 33,
@@ -54,7 +54,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/youtube.com.ico",
     "slug": "new",
     "status": "up",
-    "uptime": "99.10%",
+    "uptime": "99.11%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -62,7 +62,7 @@
     "time": 426,
     "timeDay": 355,
     "timeWeek": 335,
-    "timeMonth": 351,
+    "timeMonth": 350,
     "timeYear": 413,
     "dailyMinutesDown": {}
   },
@@ -80,7 +80,7 @@
     "time": 520,
     "timeDay": 495,
     "timeWeek": 449,
-    "timeMonth": 439,
+    "timeMonth": 445,
     "timeYear": 532,
     "dailyMinutesDown": {
       "2026-06-04": 385,
@@ -101,22 +101,23 @@
     "url": "https://dolar.wilkinsonpc.com.co/",
     "icon": "https://icons.duckduckgo.com/ip3/dolar.wilkinsonpc.com.co.ico",
     "slug": "dolar-trm",
-    "status": "up",
+    "status": "down",
     "uptime": "99.86%",
-    "uptimeDay": "87.86%",
+    "uptimeDay": "87.84%",
     "uptimeWeek": "90.44%",
     "uptimeMonth": "96.73%",
     "uptimeYear": "99.73%",
     "time": 239,
-    "timeDay": 446,
-    "timeWeek": 329,
-    "timeMonth": 289,
+    "timeDay": 343,
+    "timeWeek": 309,
+    "timeMonth": 287,
     "timeYear": 234,
     "dailyMinutesDown": {
       "2026-11-22": 471,
       "2026-12-17": 433,
       "2026-12-18": 355,
-      "2026-12-19": 175
+      "2026-12-19": 175,
+      "2026-12-20": 0
     }
   },
   {
@@ -133,7 +134,7 @@
     "time": 510,
     "timeDay": 365,
     "timeWeek": 334,
-    "timeMonth": 363,
+    "timeMonth": 312,
     "timeYear": 381,
     "dailyMinutesDown": {
       "2025-12-24": 20,
@@ -156,7 +157,7 @@
     "time": 484,
     "timeDay": 338,
     "timeWeek": 297,
-    "timeMonth": 311,
+    "timeMonth": 312,
     "timeYear": 529,
     "dailyMinutesDown": {
       "2026-01-27": 33,
