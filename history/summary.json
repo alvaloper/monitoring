@@ -100,16 +100,16 @@
     "url": "https://dolar.wilkinsonpc.com.co/",
     "icon": "https://icons.duckduckgo.com/ip3/dolar.wilkinsonpc.com.co.ico",
     "slug": "dolar-trm",
-    "status": "down",
-    "uptime": "99.66%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "85.31%",
-    "uptimeMonth": "90.91%",
-    "uptimeYear": "99.15%",
+    "status": "up",
+    "uptime": "99.64%",
+    "uptimeDay": "75.52%",
+    "uptimeWeek": "82.42%",
+    "uptimeMonth": "90.11%",
+    "uptimeYear": "99.09%",
     "time": 225,
-    "timeDay": 116,
-    "timeWeek": 293,
-    "timeMonth": 311,
+    "timeDay": 226,
+    "timeWeek": 309,
+    "timeMonth": 314,
     "timeYear": 237,
     "dailyMinutesDown": {
       "2026-11-22": 471,
@@ -123,7 +123,7 @@
       "2026-12-26": 694,
       "2026-12-27": 221,
       "2026-12-29": 504,
-      "2026-12-30": 0
+      "2026-12-30": 353
     }
   },
   {
